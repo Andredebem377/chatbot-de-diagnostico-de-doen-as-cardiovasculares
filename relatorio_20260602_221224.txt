@@ -1,0 +1,70 @@
+==================================================================
+  RELATÓRIO DE AVALIAÇÃO DE RISCO CARDÍACO
+  Gerado em: 02/06/2026 às 22:12:24
+  Projeto N2 – Inteligência Artificial | André de Bem Zanella
+  Dataset: Heart Disease UCI | Modelos: LR · RF · GB
+==================================================================
+
+1. DADOS CLÍNICOS COLETADOS
+------------------------------------------------------------------
+
+  Idade                                  21
+  Sexo                                   Masculino
+  Tipo de dor no peito                   Angina típica
+  Pressão arterial em repouso (mmHg)     Não informado
+  Colesterol sérico (mg/dl)              Não informado
+  Glicemia em jejum > 120 mg/dl          Não
+  ECG em repouso                         Não informado
+  Frequência cardíaca máxima (bpm)       Não informado
+  Angina por exercício                   Sim
+  Depressão ST no exercício              Não informado
+  Inclinação do segmento ST              Não informado
+  Vasos comprometidos (fluoroscopia)     Não informado
+  Talassemia                             Não informado
+
+2. RESULTADO DOS MODELOS DE MACHINE LEARNING
+------------------------------------------------------------------
+
+  Modelo                      Probabilidade    Predição   AUC-ROC
+  -------------------------- --------------  ----------  --------
+  Regressão Logística                 10.8%   SEM RISCO    0.9665
+  Random Forest                       17.3%   SEM RISCO    0.9524
+  Gradient Boosting                   22.2%   SEM RISCO    0.9280
+
+  Votos de risco: 0 de 3 modelos
+  Consenso:       BAIXO RISCO
+
+3. FATORES DE RISCO IDENTIFICADOS
+------------------------------------------------------------------
+
+  [!] Sexo: Masculino — homens têm risco cardiovascular maior
+  [!] Dor no peito (cp): Angina típica — padrão clássico de doença coronariana
+  [!] Angina por exercício: Dor que piora com esforço — sinal importante
+
+4. PONTOS POSITIVOS / DENTRO DA NORMALIDADE
+------------------------------------------------------------------
+
+  [+] Idade: 21 anos — baixo risco relacionado à idade
+  [+] Glicemia: Glicemia em jejum normal
+
+5. DIAGNÓSTICO E RECOMENDAÇÃO
+------------------------------------------------------------------
+
+  Grau de risco estimado: BAIXO (com fatores de atenção)
+
+  Os modelos não identificaram alto risco, mas há fatores clínicos que merecem monitoramento regular com seu médico.
+
+  Próximos passos sugeridos:
+    - Mantenha check-ups anuais com seu médico
+    - Monitore pressão arterial e colesterol regularmente
+    - Pratique atividade física moderada com regularidade
+    - Mantenha alimentação equilibrada e evite o tabagismo
+
+==================================================================
+  AVISO IMPORTANTE
+------------------------------------------------------------------
+  Este relatório foi gerado por um sistema acadêmico de Machine Learning
+  e NÃO constitui diagnóstico médico. Os modelos foram treinados em um
+  dataset de 303 pacientes (Heart Disease UCI) e têm limitações.
+  Consulte sempre um profissional de saúde para avaliação clínica.
+==================================================================
